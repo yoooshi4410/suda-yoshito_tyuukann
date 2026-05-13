@@ -1,0 +1,29 @@
+table,th,td{
+    border:3px solid black;
+}
+
+h2{
+    margin-left:300px;
+}
+
+aside{
+    margin-right:100px;
+}
+
+.side{
+    display:flex;
+}
+
+.color{
+    margin-top:30px;
+    display:flex;
+    line-height:5px;
+}
+
+.submitarea{
+    text-align:right;
+}
+
+.submit-back{
+    margin-left:680px;
+}
