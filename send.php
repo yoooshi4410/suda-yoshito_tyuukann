@@ -1,6 +1,6 @@
 <?php
         if($_SERVER["REQUEST_METHOD"] != "POST"){
-            header("Location: http://localhost:8080/php/contact.php");
+            header("Location: contact.php");
             exit;
         }
 ?>
@@ -12,7 +12,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>お問い合わせフォーム-送信完了画面</title>
-    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
@@ -46,7 +46,7 @@
     ?>
 
     <br>
-    <a href="http://localhost:8080/php/contact.php">お問い合わせフォームに戻る</a>
+    <a href="contact.php">お問い合わせフォームに戻る</a>
 
 </body>
 </html>
