@@ -1,6 +1,6 @@
 <?php
         if($_SERVER["REQUEST_METHOD"] != "POST"){
-            header("Location: http://localhost:8080/php/contact.php");
+            header("Location: contact.php");
             exit;
         }
 ?>
@@ -10,8 +10,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>お問い合わせフォーム-確認画面</title>
-    <link rel="stylesheet" href="../style.css">
+    <title>お問い合わせフォーム - 確認画面</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
@@ -55,24 +55,26 @@
             <table>
                 <tr><th>お名前</th>
                 <td><?=htmlspecialchars($name,ENT_QUOTES,'UTF-8')?></td></tr>
-                <input type="hidden" name="name" value="<?=htmlspecialchars($name,ENT_QUOTES,'UTF-8')?>">
-
+                
                 <tr><th>会社名</th>
                 <td><?=htmlspecialchars($companyName,ENT_QUOTES,'UTF-8')?></td></tr>
-                <input type="hidden" name="companyName" value="<?=htmlspecialchars($companyName,ENT_QUOTES,'UTF-8')?>">
-
+                
                 <tr><th>メールアドレス</th>
                 <td><?=htmlspecialchars($email,ENT_QUOTES,'UTF-8')?></td></tr>
-                <input type="hidden" name="email" value="<?=htmlspecialchars($email,ENT_QUOTES,'UTF-8')?>">
-
+                
                 <tr><th>年齢</th>
                 <td><?=htmlspecialchars($age,ENT_QUOTES,'UTF-8')?></td></tr>
-                <input type="hidden" name="age" value="<?=htmlspecialchars($age,ENT_QUOTES,'UTF-8')?>">
-
+                
                 <tr><th>お問い合わせ内容</th>
                 <td><?=htmlspecialchars($message,ENT_QUOTES,'UTF-8')?></td></tr>
-                <input type="hidden" name="message" value="<?=htmlspecialchars($message,ENT_QUOTES,'UTF-8')?>">
             </table>
+
+            <input type="hidden" name="name" value="<?=htmlspecialchars($name,ENT_QUOTES,'UTF-8')?>">
+            <input type="hidden" name="companyName" value="<?=htmlspecialchars($companyName,ENT_QUOTES,'UTF-8')?>">
+            <input type="hidden" name="email" value="<?=htmlspecialchars($email,ENT_QUOTES,'UTF-8')?>">
+            <input type="hidden" name="age" value="<?=htmlspecialchars($age,ENT_QUOTES,'UTF-8')?>">
+            <input type="hidden" name="message" value="<?=htmlspecialchars($message,ENT_QUOTES,'UTF-8')?>">
+
         <div class=submitarea>
         <input type="submit" id="submit" name="submit" value="送信"><br>
         </div>
